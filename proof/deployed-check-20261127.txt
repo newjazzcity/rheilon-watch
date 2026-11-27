@@ -1,0 +1,32 @@
+# Rheilon deployed-code check, run 2026-11-27T23:00:30Z
+# repo: github.com/rheilonfinance/rheilon-contracts at 2ef5dfd544f434c18265fe7fcde6764341b8645c
+# command: npm ci --ignore-scripts && npm run check (their scripts/check-deployed.js), RH_RPC=https://rpc.mainnet.chain.robinhood.com
+Chain 4663: comparing deployed code with this repository
+
+Shared by v1 and v2 (contracts/)
+  ✓ RheilonRegistry 0x91D1244361560Ca7E1BFFA60FE29981ED2371A63
+  ✓ ChainlinkOracle 0xc3573a8f0235E12C40667f9d3cCd7251591618a3
+  ✓ UniswapV3Adapter 0x2d2bF902Ee7F51769F8B10D8da13DE68aadD6181
+
+v2 (contracts/)
+  ✓ RheilonFactory 0xAfb187494ebb15aD8CC51A1e350747AB8021Fa41
+  ✓ RheilonAccountDeployer 0xD392e27AB8C48aAeeb052F4d50740ccF2701b6BE
+  ✓ RheilonFactory.registry() = 0x91D1244361560Ca7E1BFFA60FE29981ED2371A63
+  ✓ RheilonFactory.deployer() = 0xD392e27AB8C48aAeeb052F4d50740ccF2701b6BE
+  ✓ RheilonAccountDeployer.factory() = 0xAfb187494ebb15aD8CC51A1e350747AB8021Fa41
+
+  v2 crews: 1
+  ✓ RheilonAccount "Day One" 0xF4251D5D1668c082053aAEd0ABF39b96e32f470e
+
+v1 (verification/RheilonLaunch.flat.sol)
+  ✓ RheilonLaunch 0xd8f941e1B65BEDb7f7a3bCCdE26e244347FcFC34
+  ✓ RheilonFactory 0x62306E1C55AE3CA8D6CE874c275eeB3C16c349A8
+  ✓ RheilonLaunch.factory() = 0x62306E1C55AE3CA8D6CE874c275eeB3C16c349A8
+  ✓ RheilonLaunch.registry() = 0x91D1244361560Ca7E1BFFA60FE29981ED2371A63
+  ✓ RheilonLaunch.oracle() = 0xc3573a8f0235E12C40667f9d3cCd7251591618a3
+  ✓ RheilonLaunch.adapter() = 0x2d2bF902Ee7F51769F8B10D8da13DE68aadD6181
+
+  v1 crews: 1
+  ✓ RheilonAccount "Rheilon" 0x8b2863793210a9C53B4305e1D32F848e54FA21b4
+
+All deployed code matches this repository.

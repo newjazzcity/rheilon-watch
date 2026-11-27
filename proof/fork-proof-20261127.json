@@ -1,0 +1,138 @@
+{
+  "proof": "Department of Jazz Standard No. 2 (draft), notices on a Robinhood Chain fork",
+  "rpc": "a local anvil fork of Robinhood Chain",
+  "crew": "0xF4251D5D1668c082053aAEd0ABF39b96e32f470e",
+  "steps": [
+    {
+      "step": "start",
+      "pitches": [
+        {
+          "id": 0,
+          "kind": "trade",
+          "state": "can run"
+        }
+      ]
+    },
+    {
+      "step": "newcomer joins",
+      "at": "2026-11-27T22:46:14.000Z",
+      "pitches": [
+        {
+          "id": 0,
+          "kind": "trade",
+          "state": "in cool-off",
+          "runsFrom": 1795856032
+        }
+      ],
+      "notices": [
+        {
+          "type": "ready-cool-off",
+          "id": 0,
+          "line": "Pitch #0 in crew 0xF4251D5D1668c082053aAEd0ABF39b96e32f470e has enough signatures; it can run from 2026-11-28T08:53:52.000Z. Anyone who disagrees can leave before then."
+        }
+      ]
+    },
+    {
+      "step": "new pitch",
+      "at": "2026-11-27T22:46:15.000Z",
+      "pitches": [
+        {
+          "id": 0,
+          "kind": "trade",
+          "state": "in cool-off",
+          "runsFrom": 1795856032
+        },
+        {
+          "id": 1,
+          "kind": "set-joins",
+          "state": "in cool-off",
+          "runsFrom": 1795862775
+        }
+      ],
+      "notices": [
+        {
+          "type": "new-pitch",
+          "id": 1,
+          "line": "New pitch #1 in crew 0xF4251D5D1668c082053aAEd0ABF39b96e32f470e: set-joins. Expires 2026-11-30T22:46:15.000Z."
+        }
+      ]
+    },
+    {
+      "step": "cool-off over",
+      "at": "2026-11-28T10:47:15.000Z",
+      "pitches": [
+        {
+          "id": 0,
+          "kind": "trade",
+          "state": "can run",
+          "runsFrom": 1795856032
+        },
+        {
+          "id": 1,
+          "kind": "set-joins",
+          "state": "can run",
+          "runsFrom": 1795862775
+        }
+      ],
+      "notices": [
+        {
+          "type": "can-run",
+          "id": 0,
+          "line": "Pitch #0 in crew 0xF4251D5D1668c082053aAEd0ABF39b96e32f470e can run now."
+        },
+        {
+          "type": "can-run",
+          "id": 1,
+          "line": "Pitch #1 in crew 0xF4251D5D1668c082053aAEd0ABF39b96e32f470e can run now."
+        }
+      ]
+    },
+    {
+      "step": "pitch ran",
+      "at": "2026-11-28T10:47:16.000Z",
+      "pitches": [
+        {
+          "id": 0,
+          "kind": "trade",
+          "state": "can run",
+          "runsFrom": 1795856032
+        }
+      ],
+      "notices": [
+        {
+          "type": "gone",
+          "id": 1,
+          "line": "Pitch #1 in crew 0xF4251D5D1668c082053aAEd0ABF39b96e32f470e is no longer open (ran, was cancelled or expired)."
+        }
+      ]
+    },
+    {
+      "step": "read again",
+      "at": "2026-11-28T10:47:16.000Z",
+      "pitches": [
+        {
+          "id": 0,
+          "kind": "trade",
+          "state": "can run",
+          "runsFrom": 1795856032
+        }
+      ],
+      "notices": []
+    }
+  ],
+  "fired": [
+    "0xF4251D5D1668c082053aAEd0ABF39b96e32f470e:0:ready-cool-off",
+    "0xF4251D5D1668c082053aAEd0ABF39b96e32f470e:1:new-pitch",
+    "0xF4251D5D1668c082053aAEd0ABF39b96e32f470e:0:can-run",
+    "0xF4251D5D1668c082053aAEd0ABF39b96e32f470e:1:can-run",
+    "0xF4251D5D1668c082053aAEd0ABF39b96e32f470e:1:gone"
+  ],
+  "everyTypeOnce": true,
+  "typesSeen": [
+    "can-run",
+    "gone",
+    "new-pitch",
+    "ready-cool-off"
+  ],
+  "ok": true
+}

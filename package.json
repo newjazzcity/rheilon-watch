@@ -1,0 +1,35 @@
+{
+  "name": "rheilon-watch",
+  "version": "0.1.0",
+  "description": "Read any Rheilon crew on Robinhood Chain (members, rules, holdings, pitches and when each can run) and get an alert when a pitch needs you.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "rheilon-watch": "bin/rheilon-watch.mjs"
+  },
+  "exports": {
+    ".": "./src/crew.mjs",
+    "./watch": "./src/watch.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "viem": "2.58.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/newjazzcity/rheilon-watch.git"
+  },
+  "homepage": "https://github.com/newjazzcity/rheilon-watch",
+  "author": "New Jazz City (https://newjazzcity.pages.dev)"
+}
